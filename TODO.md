@@ -1,0 +1,7 @@
+- [x] Change settings.py to use SQLite database and remove pymysql import
+- [x] Fix models.py: remove max_length from DateTimeField and FloatField
+- [x] Add error handling in views.py add function
+- [x] Install requirements
+- [x] Run python manage.py check
+- [x] Run python manage.py migrate
+- [x] Run python manage.py runserver
