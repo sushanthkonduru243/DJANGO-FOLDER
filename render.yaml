@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: django-web-service
+    env: python
+    rootDir: Y24ENV
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn Y24ENV.wsgi:application
+    autoDeploy: true
+    envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: Y24ENV.settings
+      # Add your SECRET_KEY and other environment variables here
